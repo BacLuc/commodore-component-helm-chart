@@ -1,0 +1,8 @@
+parameters:
+  helm_chart:
+    =_metadata:
+      multi_tenant: true
+    createNamespace: true
+    charts:
+      chart1:
+    helm_values:
