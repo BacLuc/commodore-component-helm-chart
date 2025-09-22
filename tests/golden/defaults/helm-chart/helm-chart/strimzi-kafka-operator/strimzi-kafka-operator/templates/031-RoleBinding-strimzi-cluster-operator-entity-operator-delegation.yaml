@@ -1,0 +1,39 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  labels:
+    app: strimzi
+    chart: strimzi-kafka-operator-0.47.0
+    component: entity-operator-role-binding
+    heritage: Helm
+    release: release-name
+  name: strimzi-cluster-operator-entity-operator-delegation
+  namespace: vshn-kafka
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: strimzi-entity-operator
+subjects:
+  - kind: ServiceAccount
+    name: strimzi-cluster-operator
+    namespace: default
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  labels:
+    app: strimzi
+    chart: strimzi-kafka-operator-0.47.0
+    component: entity-operator-role-binding
+    heritage: Helm
+    release: release-name
+  name: strimzi-cluster-operator-entity-operator-delegation
+  namespace: default
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: strimzi-entity-operator
+subjects:
+  - kind: ServiceAccount
+    name: strimzi-cluster-operator
+    namespace: default
