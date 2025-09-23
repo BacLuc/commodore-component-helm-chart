@@ -1,0 +1,2 @@
+from_chart: from-helm-chart
+value_to_override: from-helm-chart

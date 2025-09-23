@@ -1,0 +1,12 @@
+Namespace: {{ .Release.Namespace }}
+Name: {{ .Release.Name }}
+Revision {{ .Release.Revision }}
+Service {{ .Release.Service }}
+Chart {{ .Chart.Name }}
+Annotations {{ .Chart.Annotations }}
+Version {{ .Chart.Version }}
+Template.Name {{ .Template.Name }}
+Template.BasePath {{ .Template.BasePath }}
+
+Values:
+{{ .Values | toYaml }}
