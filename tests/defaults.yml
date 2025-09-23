@@ -13,3 +13,19 @@ parameters:
         enabled: true
     createNamespace: true
     namespace: my-helm-chart
+
+  local_helm_chart:
+    charts:
+      chart1:
+        name: strimzi-kafka-operator
+        version: 0.47.0
+        source: https://strimzi.io/charts
+    helm_values:
+      watchNamespaces:
+        - vshn-kafka
+      fullReconciliationIntervalMs: 60000
+      kafkaBridge:
+        enabled: true
+    createNamespace: true
+    namespace: my-helm-chart
+

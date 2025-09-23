@@ -1,0 +1,12 @@
+parameters:
+  helm_chart:
+    charts:
+      chart1:
+        name: empty-helm-chart
+        version: 0.1.0
+        source: https://github.com/BacLuc/commodore-component-helm-chart.git
+        path: tests/empty-helm-chart
+    helm_values:
+      value_to_override: from_parameters
+    createNamespace: true
+    namespace: my-helm-chart
