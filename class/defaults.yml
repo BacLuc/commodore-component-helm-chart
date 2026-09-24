@@ -2,6 +2,9 @@ parameters:
   helm_chart:
     =_metadata:
       multi_tenant: true
+      multi_instance: true
+      multi_version: true
+    namespace: ${_instance}
     createNamespace: true
     charts:
       chart1:
